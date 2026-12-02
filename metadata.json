@@ -1,0 +1,6 @@
+{
+  "name": "RBSE 10th Master",
+  "description": "Complete 100% offline RBSE NCERT Class 10 study companion covering all 7 subjects (Maths, Science, Social Science, English, Hindi, Urdu, Sanskrit) with NCERT book summaries, passbook Q&A, line-by-line Maths step explanations, Science notes, English/Hindi/Urdu/Sanskrit grammar, and 10-year board question papers in English, Hindi, and Hinglish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
